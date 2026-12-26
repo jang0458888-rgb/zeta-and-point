@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jang0458888-rgb.github.io/zeta-and-point/sitemap.xml
