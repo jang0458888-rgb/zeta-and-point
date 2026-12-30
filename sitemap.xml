@@ -15,4 +15,22 @@
       <image:title>제타앤포인트산업 로고</image:title>
     </image:image>
   </url>
+  <url>
+    <loc>https://jang0458888-rgb.github.io/zeta-and-point/golf/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://jang0458888-rgb.github.io/zeta-and-point/golf/images/golf-house.jpg</image:loc>
+      <image:title>제타앤포인트 골프 시공 — 전원주택·채광형 스타일 예시</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://jang0458888-rgb.github.io/zeta-and-point/golf/images/golf-vip-wood.jpg</image:loc>
+      <image:title>제타앤포인트 골프 시공 — 프리미엄 우드 VIP 룸 스타일 예시</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://jang0458888-rgb.github.io/zeta-and-point/golf/images/park-wide.jpg</image:loc>
+      <image:title>제타앤포인트 골프 시공 — 스크린파크골프 다타석 전경 스타일 예시</image:title>
+    </image:image>
+  </url>
 </urlset>
